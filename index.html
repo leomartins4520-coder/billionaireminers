@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billionaire Miners | Mine the Future</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .serif {
+      font-family: 'Playfair Display', serif;
+    }
+    .hero-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/2000/1200');
+      background-size: cover;
+      background-position: center;
+    }
+    .gold-gradient {
+      background: linear-gradient(90deg, #facc15, #eab308, #facc15);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .particle {
+      position: absolute;
+      background: #facc15;
+      border-radius: 50%;
+      animation: float 25s linear infinite;
+      opacity: 0.15;
+    }
+  </style>
+</head>
+<body class="bg-[#0a0a0a] text-white overflow-x-hidden">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-yellow-500/20">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-gem text-3xl text-yellow-400"></i>
+        <span class="text-2xl font-bold serif tracking-tight">Billionaire Miners</span>
+      </div>
+      
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#projects" class="hover:text-yellow-400 transition">Mines & Projects</a>
+        <a href="#opportunities" class="hover:text-yellow-400 transition">Opportunities</a>
+        <a href="#performance" class="hover:text-yellow-400 transition">Performance</a>
+        <a href="#syndicate" class="hover:text-yellow-400 transition">The Syndicate</a>
+      </div>
+      
+      <div class="flex items-center gap-4">
+        <button onclick="document.getElementById('login-modal').classList.remove('hidden')" 
+                class="px-6 py-2.5 text-sm font-semibold border border-yellow-400 hover:bg-yellow-400 hover:text-black transition rounded-full">
+          Member Login
+        </button>
+        <button onclick="window.location.href='#opportunities'" 
+                class="px-6 py-2.5 bg-yellow-400 hover:bg-amber-300 text-black font-semibold rounded-full transition">
+          Join the Syndicate
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg h-screen flex items-center relative">
+    <div class="max-w-5xl mx-auto px-6 text-center z-10">
+      <h1 class="text-6xl md:text-7xl font-bold serif leading-tight mb-6">
+        Mine the Future.<br>
+        <span class="gold-gradient">Build Generational Wealth.</span>
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-300 max-w-2xl mx-auto mb-10">
+        Curated mining investments for those who play at the highest level.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button onclick="document.getElementById('login-modal').classList.remove('hidden')" 
+                class="px-10 py-4 bg-yellow-400 hover:bg-amber-300 text-black text-lg font-semibold rounded-2xl transition">
+          Join the Syndicate
+        </button>
+        <button onclick="document.getElementById('opportunities').scrollIntoView({ behavior: 'smooth' })" 
+                class="px-10 py-4 border border-white/60 hover:border-yellow-400 text-lg font-semibold rounded-2xl transition">
+          Explore Opportunities
+        </button>
+      </div>
+    </div>
+
+    <!-- Live Ticker -->
+    <div class="absolute bottom-8 left-0 right-0 bg-black/70 py-3 text-xs md:text-sm">
+      <div class="max-w-7xl mx-auto px-6 flex items-center gap-8 overflow-x-auto">
+        <span class="font-mono whitespace-nowrap">BTC <span class="text-green-400">$108,742</span> <span class="text-green-400">+2.84%</span></span>
+        <span class="font-mono whitespace-nowrap">GOLD <span class="text-yellow-400">$3,284</span> <span class="text-green-400">+1.12%</span></span>
+        <span class="font-mono whitespace-nowrap">Rare Earth Index <span class="text-emerald-400">+4.67%</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opportunities -->
+  <section id="opportunities" class="py-24 bg-[#111111]">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl font-bold serif text-center mb-4">Investment Opportunities</h2>
+      <p class="text-center text-gray-400 mb-16">Tiered funds for elite investors</p>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Genesis -->
+        <div class="bg-gradient-to-b from-zinc-900 to-black border border-yellow-500/30 rounded-3xl p-8 hover:border-yellow-400 transition group">
+          <h3 class="text-2xl font-semibold mb-2">Genesis Fund</h3>
+          <p class="text-emerald-400 text-sm mb-6">Entry • 15-25% IRR</p>
+          <div class="text-5xl font-bold mb-8">$500K<span class="text-base font-normal text-gray-400"> min</span></div>
+          <ul class="space-y-3 text-sm mb-10">
+            <li>✓ Bitcoin & Ethereum Mining</li>
+            <li>✓ Gold & Silver Operations</li>
+            <li>✓ Quarterly Distributions</li>
+          </ul>
+          <button class="w-full py-4 bg-white text-black font-semibold rounded-2xl group-hover:bg-yellow-400 transition">Invest Now</button>
+        </div>
+
+        <!-- Sovereign -->
+        <div class="bg-gradient-to-b from-amber-900/20 to-black border border-yellow-400 rounded-3xl p-8 relative scale-105">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-400 text-black text-xs font-bold px-6 py-1 rounded-full">MOST POPULAR</div>
+          <h3 class="text-2xl font-semibold mb-2">Sovereign Fund</h3>
+          <p class="text-emerald-400 text-sm mb-6">Flagship • 30-45% IRR</p>
+          <div class="text-5xl font-bold mb-8">$2M<span class="text-base font-normal text-gray-400"> min</span></div>
+          <ul class="space-y-3 text-sm mb-10">
+            <li>✓ Mixed Mining Portfolio</li>
+            <li>✓ Rare Earth & Lithium</li>
+            <li>✓ Priority Deal Flow</li>
+            <li>✓ Syndicate Events</li>
+          </ul>
+          <button class="w-full py-4 bg-yellow-400 text-black font-semibold rounded-2xl">Join Sovereign</button>
+        </div>
+
+        <!-- Empire -->
+        <div class="bg-gradient-to-b from-zinc-900 to-black border border-yellow-500/30 rounded-3xl p-8 hover:border-yellow-400 transition group">
+          <h3 class="text-2xl font-semibold mb-2">Empire Fund</h3>
+          <p class="text-emerald-400 text-sm mb-6">Ultra • 50%+ IRR</p>
+          <div class="text-5xl font-bold mb-8">$10M<span class="text-base font-normal text-gray-400"> min</span></div>
+          <ul class="space-y-3 text-sm mb-10">
+            <li>✓ Direct Project Ownership</li>
+            <li>✓ Energy Infrastructure</li>
+            <li>✓ Family Office Access</li>
+            <li>✓ Private Jet Events</li>
+          </ul>
+          <button class="w-full py-4 bg-white text-black font-semibold rounded-2xl group-hover:bg-yellow-400 transition">Apply for Empire</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance -->
+  <section id="performance" class="py-24 bg-black">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl font-bold serif text-center mb-16">Proven Performance</h2>
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div>
+          <div class="text-6xl font-bold text-emerald-400">47.8%</div>
+          <div class="text-gray-400 mt-2">Average Annual Return</div>
+        </div>
+        <div>
+          <div class="text-6xl font-bold text-yellow-400">12.4x</div>
+          <div class="text-gray-400 mt-2">MOIC Since Inception</div>
+        </div>
+        <div>
+          <div class="text-6xl font-bold">98</div>
+          <div class="text-gray-400 mt-2">Active Projects</div>
+        </div>
+        <div>
+          <div class="text-6xl font-bold text-emerald-400">$2.8B</div>
+          <div class="text-gray-400 mt-2">AUM</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login Modal -->
+  <div id="login-modal" class="hidden fixed inset-0 bg-black/90 flex items-center justify-center z-[100]">
+    <div class="bg-zinc-900 rounded-3xl p-10 w-full max-w-md mx-4">
+      <h2 class="text-3xl font-bold mb-8 text-center">Member Portal</h2>
+      <input type="email" placeholder="Email Address" class="w-full bg-black border border-white/20 rounded-2xl px-6 py-4 mb-4 focus:outline-none focus:border-yellow-400">
+      <input type="password" placeholder="Password" class="w-full bg-black border border-white/20 rounded-2xl px-6 py-4 mb-8 focus:outline-none focus:border-yellow-400">
+      <button onclick="alert('Welcome back to Billionaire Miners. (Demo)')" 
+              class="w-full py-4 bg-yellow-400 text-black font-bold rounded-2xl hover:bg-amber-300">
+        Sign In Securely
+      </button>
+      <p class="text-center text-xs text-gray-500 mt-6">Protected by institutional-grade security</p>
+    </div>
+  </div>
+
+  <script>
+    // Close modal when clicking outside
+    document.getElementById('login-modal').addEventListener('click', function(e) {
+      if (e.target === this) this.classList.add('hidden');
+    });
+  </script>
+</body>
+</html>
